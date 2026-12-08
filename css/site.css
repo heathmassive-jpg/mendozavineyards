@@ -523,7 +523,8 @@ a:hover { text-decoration-thickness: 2px; }
 .badge--reduced { background: var(--c-wine); color: var(--c-white); }
 /* Sits under the status badge when a card carries both. */
 .badge--second { top: calc(var(--s-3) + 1.75rem); }
-.badge--region  { background: var(--c-gold); color: var(--c-on-gold); }
+.badge--region,
+.badge--pending { background: var(--c-gold); color: var(--c-on-gold); }
 .badge--bitcoin { background: var(--c-amber); color: var(--c-on-amber); }
 
 /* ============================================================ inventory table */

@@ -37,8 +37,13 @@
   }
 
   /* ============================================================ helpers */
+  // Reads a number in the page's own format: 10,120.5 in English, 10.120,5 in Spanish
+  // and German, 10 120,5 in French.
+  var english = (document.documentElement.lang || 'en').slice(0, 2) === 'en';
   function num(text) {
-    var m = String(text).replace(/,/g, '').match(/([\d.]+)\s*([MK])?/i);
+    var t = String(text).replace(/(\d)\s(?=\d)/g, '$1');
+    t = english ? t.replace(/,/g, '') : t.replace(/\./g, '').replace(/,/g, '.');
+    var m = t.match(/([\d.]+)\s*([MK])?/i);
     if (!m) return null;
     var v = parseFloat(m[1]);
     if (isNaN(v)) return null;
@@ -94,6 +99,9 @@
     };
 
     var tableStatus = document.getElementById('result-count');
+    // "Showing 8 of 39" comes from the markup, so the total can't go stale here and
+    // stays in the page's own language.
+    var tableCount = tableStatus ? tableStatus.textContent.split('·')[0].trim() : '';
     var applyTableSort = function () {
       var fn = TABLE_SORTS[homeSort.value];
       if (!fn) return;
@@ -101,8 +109,9 @@
       rows.slice().sort(fn).forEach(function (r) { frag.appendChild(r); });
       tbody.appendChild(frag);
       if (tableStatus) {
-        tableStatus.textContent = 'Showing ' + rows.length + ' of 46 · sorted by ' +
-          homeSort.options[homeSort.selectedIndex].text.trim().toLowerCase();
+        var sortLabel = homeSort.options[homeSort.selectedIndex].text.trim();
+        tableStatus.textContent = tableCount + ' · ' +
+          (english ? 'sorted by ' + sortLabel.toLowerCase() : sortLabel);
       }
     };
 
@@ -127,6 +136,9 @@
   // separate pages, so this must not assume one status.
   var total = cards.length;
   var noun = (countEl && countEl.dataset.noun) || 'properties';
+  // Sentence templates come from the markup so they stay in the page's own language.
+  var sayAll = (countEl && countEl.dataset.all) || 'Showing all {n} {noun}';
+  var saySome = (countEl && countEl.dataset.some) || 'Showing {shown} of {total} {noun}';
 
   cards.forEach(function (c) {
     c._types = (c.dataset.types || '').split(/\s+/).filter(Boolean);
@@ -198,16 +210,15 @@
     // Re-order what's left, within each list.
     var fn = CARD_SORTS[sortSel && sortSel.value];
     if (fn) {
-      var lists = {};
-      cards.forEach(function (c) {
-        var ul = c.parentNode;
-        (lists[ul.className + (ul.id || '')] = lists[ul.className + (ul.id || '')] || { ul: ul, items: [] })
-          .items.push(c);
-      });
-      Object.keys(lists).forEach(function (k) {
+      // Grouped by the list element itself: the sold page has two lists (sold, withdrawn)
+      // with the same class, and a withdrawn card must not move in among the sold ones.
+      var uls = [];
+      cards.forEach(function (c) { if (uls.indexOf(c.parentNode) < 0) uls.push(c.parentNode); });
+      uls.forEach(function (ul) {
         var frag = document.createDocumentFragment();
-        lists[k].items.slice().sort(fn).forEach(function (c) { frag.appendChild(c); });
-        lists[k].ul.appendChild(frag);
+        cards.filter(function (c) { return c.parentNode === ul; }).sort(fn)
+          .forEach(function (c) { frag.appendChild(c); });
+        ul.appendChild(frag);
       });
     }
 
@@ -224,8 +235,8 @@
 
     if (countEl) {
       countEl.textContent = active
-        ? 'Showing ' + shown + ' of ' + total + ' ' + noun
-        : 'Showing all ' + total + ' ' + noun;
+        ? saySome.replace('{shown}', shown).replace('{total}', total).replace('{noun}', noun)
+        : sayAll.replace('{n}', total).replace('{noun}', noun);
     }
     if (emptyEl) emptyEl.hidden = shown !== 0;
     if (clearBtn) clearBtn.hidden = !active;

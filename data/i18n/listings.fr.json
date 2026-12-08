@@ -3,7 +3,8 @@
   "_verify": "py tools/tests/test_listing_translations.py fr",
   "_corrections": [
     "[FIXED IN ENGLISH SOURCE 2026-07-29] gorgeous-vineyard[2] 'well and and a'; 72[2] 'does not looks'; nice-pool-home[0] 'from the the center', [1] 'is a a park area' and 'eucalytus'->'eucalyptus', [3] missing comma in 'annual vegetables vineyard'; cheap-cabernet[2] 'is the roughly the estimated'.",
-    "🔴 OPEN FOR HEATH/BYRON: property-for-sale-in-mendoza-argentina-with-pool-home-and-olive-farm has a SINGLE paragraph that is truncated mid-sentence in the source — it ends '5 bedrooms (en-suite...'. The rest of the description is missing from listings.json entirely. Translated as-is including the ellipsis; the English needs the missing text recovered."
+    "🔴 OPEN FOR HEATH/BYRON: property-for-sale-in-mendoza-argentina-with-pool-home-and-olive-farm has a SINGLE paragraph that is truncated mid-sentence in the source — it ends '5 bedrooms (en-suite...'. The rest of the description is missing from listings.json entirely. Translated as-is including the ellipsis; the English needs the missing text recovered.",
+    "[2026-12-07 UPDATE FROM LIVE SITE] historic-rural-estate (owners' statement), vineyard-property-with-orchard and mineral-springs-oasis-for-sale translated from Byron's live pages. English typos fixed on the way in ('more tha', 'Some the Malbec', '30,000 35,000 kg' read as a range, 'the building could serve' read as 'the other building', 'natural water slopes' read as 'natural springs')."
   ],
   "listings": {
     "valle-de-uco-mendoza-fine-wine-vineyard-for-sale-with-winery-operation": {
@@ -87,7 +88,6 @@
     },
     "valle-de-uco-vineyard-wine-exports-hotel-project-for-sale-mendoza-argentina": {
       "title": "Valle de Uco ! Domaine viticole exceptionnel avec exports de vins primés et projet de resort de luxe",
-      "kicker": "Trois vignobles au total",
       "paragraphs": [
         "Cette société est une véritable exploitation clés en main. Elle travaille avec une société de gestion viticole compétente de Mendoza qui conduit les vignobles et l'ensemble des opérations, y compris la vente, la logistique et l'export. Depuis plus de dix ans, les deux entreprises ont mis au point ensemble une stratégie rentable pour élaborer, promouvoir et vendre des vins de boutique de qualité issus des vignobles de la société.",
         "Afin de maîtriser la qualité du vin, seuls les raisins issus des trois vignobles sont utilisés. L'âge des vignes va de 15 à 75 ans. Les surfaces réunies portent du malbec, du cabernet sauvignon, du cabernet franc, de la syrah, du petit verdot et du carménère. Selon l'emplacement, le vignoble dispose d'un puits et d'un goutte-à-goutte, ou de l'eau venue des Andes par le réseau de canaux. Les tracteurs de la société sont abrités dans le hangar de stockage, avec le camion et les autres matériels utilisés dans les vignes.",
@@ -239,7 +239,6 @@
     },
     "ranch-for-cattle-agriculture-home-with-view-for-sale-mendoza-argentina": {
       "title": "Campo de 100 ha (250 acres) pour bovins ou culture, avec verger de coings et maison du propriétaire",
-      "kicker": "Vue sur les Andes !",
       "paragraphs": [
         "Cette finca de 100 ha (250 acres) se situe à Colonia Colomer, à l'est de San Rafael, et couvre un kilomètre carré.",
         "Elle comprend une maison de propriétaire avec 3 chambres et 2 salles de bains, une très grande cuisine-salle à manger d'environ 500 sq ft (46 m²), une buanderie, une grande entrée et une pièce séparée pouvant devenir un bureau. Il y a un vaste patio extérieur et un garage accolé avec espace pour le matériel, en plus d'un hangar.",
@@ -344,10 +343,10 @@
     },
     "historic-rural-estate-home-property-for-sale-in-mendoza-argentina-reduced": {
       "title": "Beau domaine historique avec piscine, maison et maisons d'hôtes",
-      "kicker": "Prix vient d'être réduit de US$250 000 !",
+      "kicker": "Réduit de plus de US$300 000 !",
       "paragraphs": [
         "Cette demeure de domaine de 3,2 ha (8 acres) était à l'origine la maison de campagne du colonel Campos, du 7e régiment de cavalerie argentin, qui la fit construire il y a plus de 120 ans. La rue suivante porte son nom en son honneur.",
-        "Le prix vient d'être réduit de US$200 000 (25 %) pour une vente rapide.",
+        "Le prix vient d'être fortement réduit pour une vente rapide.",
         "La partie centrale de la maison a des murs en adobe, et le beau parquet d'origine met en valeur le caractère du bâtiment principal, tout comme les hautes portes d'origine, taillées sur mesure comme on le faisait il y a un siècle.",
         "La maison fait 324,5 m² (3 492 sq ft), auxquels s'ajoutent deux grandes galeries couvertes le long de la maison, totalisant 136,75 m² (1 470 sq ft).",
         "La maison compte 4 chambres au total. Deux d'entre elles ont une salle de bains privative, les deux autres servent actuellement de salle de sport, de bureau, etc. Il y a une salle à manger, un salon, une cuisine, une bibliothèque et un vestiaire avec douche.",
@@ -360,7 +359,16 @@
         "Un long espace de vie en galerie avec grande cheminée ouverte, séparé par une arche pour créer un second salon. Les deux espaces disposent de chauffages au gaz.",
         "2 chambres doubles avec salle de bains privative, toutes deux avec chauffage au gaz. La chambre principale possède une cheminée ouverte et un dressing.",
         "2 chambres supplémentaires. L'une donne sur une pièce qui pourrait devenir une autre salle de bains privative avec dressing. Elle dispose aussi d'un chauffage au gaz et d'un poêle à bois en fonte.",
-        "En savoir plus sur cette propriété – informations détaillées des propriétaires"
+        "DÉCLARATION DES PROPRIÉTAIRES. Ce qui ressort sur le plan commercial : parmi les atouts qu'un acheteur du tourisme, de l'hôtellerie ou de l'événementiel reconnaîtra immédiatement figurent 3,2 ha dans le secteur recherché de Rama Caída, la résidence principale historique (324,5 m² plus 136,75 m² de galeries), un grand salon de réception (166,91 m²) avec une cuisine de taille professionnelle et des sanitaires séparés hommes et femmes, et une suite d'invités avec salle de bains privative attenante au salon.",
+        "S'y ajoutent une casita indépendante pouvant accueillir jusqu'à quatre personnes, une piscine de 12 mètres sur 5, deux quinchos totalisant près de 95 m², plusieurs espaces barbecue et des fours traditionnels à pain et à pizza, un stationnement couvert pour six véhicules, ainsi qu'un verger établi et des jardins paysagers arrivés à maturité.",
+        "Le terrain supplémentaire non aménagé convient au glamping, à des cabañas, au camping, à des activités équestres ou à d'autres projets touristiques (sous réserve d'autorisations). De nombreux lieux de réception et d'accueil prospères en Argentine fonctionnent avec nettement moins d'infrastructures.",
+        "Scénario de revenus 1 des propriétaires, hébergement de charme et location du lieu : une activité peu intensive, avec la casita exploitée en location indépendante ou en B&B et la chambre d'hôtes avec salle de bains privative ouverte à la réservation. Chiffre d'affaires brut annuel estimé : environ US$35 000 à US$60 000.",
+        "Scénario de revenus 2 des propriétaires, activité établie d'accueil et d'événements : une activité soutenue exploitant la casita et la suite d'invités toute l'année, avec petit-déjeuner continental en option, 15 à 20 mariages, fêtes ou événements d'entreprise par an, et plusieurs retraites de bien-être ou ateliers chaque année. Chiffre d'affaires brut annuel estimé : environ US$90 000 à US$180 000.",
+        "Scénario de revenus 3 des propriétaires, destination d'accueil et de bien-être pleinement développée : une exploitation gérée par des professionnels, réunissant hébergement de charme, mariages et fêtes, événements avec traiteur complet, séminaires d'entreprise, retraites de yoga et de bien-être, expériences d'œnotourisme et, à l'avenir, glamping, cabañas ou hébergements supplémentaires (sous réserve d'autorisations). Chiffre d'affaires brut annuel estimé : environ US$180 000 à US$480 000.",
+        "Ces chiffres correspondent uniquement au chiffre d'affaires brut et varieront selon le taux d'occupation, les tarifs, la promotion, les coûts d'exploitation et l'échelle de l'activité.",
+        "Les propriétaires ajoutent que le domaine offre plusieurs sources de revenus indépendantes : hébergement touristique, événements privés, retraites, expériences d'accueil et développement touristique futur. Les infrastructures existantes comprennent un lieu de réception pouvant accueillir environ 100 à 150 invités, une cuisine de traiteur de type professionnel, de vastes espaces de réception en plein air, des jardins arrivés à maturité et un verger productif.",
+        "Le domaine se trouve à quelques minutes de Valle Grande, de bodegas réputées, de restaurants et des services de Rama Caída ; il se prête à l'hôtellerie de charme, aux mariages, aux retraites de bien-être et aux activités touristiques.",
+        "IMPORTANT : les déclarations ci-dessus sont les opinions documentées des propriétaires et restent soumises à vos propres vérifications."
       ]
     },
     "new-home-with-agricultural-land-for-sale-mendoza-agentina": {
@@ -629,7 +637,6 @@
     },
     "well-kept-fine-wine-vineyard-for-sale-in-mendoza": {
       "title": "Vignoble de qualité bien entretenu avec piscine et cabaña, très bien situé",
-      "kicker": "Tracteur et outils inclus",
       "paragraphs": [
         "Ce vignoble bien entretenu, qui produit des raisins de qualité, bénéficie d'un excellent emplacement à l'entrée de San Rafael, sur la route qui traverse le désert depuis la ville de Mendoza.",
         "Il y a 13,8 acres (5,6 ha) de vignes sous filets, dont 5 ha de malbec et 8,8 acres de merlot. Auparavant, la bodega Valentin Bianchi (la plus connue de San Rafael) achetait des raisins de ce vignoble pour son merlot haut de gamme « Particular », qui a reçu d'excellentes critiques.",
@@ -791,13 +798,15 @@
       ]
     },
     "vineyard-property-for-sale-in-argentina-with-orchard": {
-      "title": "Finca de 14,6 ha (36 acres) avec vignoble de qualité et verger de pruniers",
-      "kicker": "Matériel agricole inclus",
+      "title": "Finca rentable de 14 ha (35 acres) avec vignoble de qualité et verger de pruniers",
+      "kicker": "Prix réduit !",
       "paragraphs": [
         "Cette finca de Cuadro Benegas, juste à l'extérieur de San Rafael, est entièrement plantée en malbec et en chardonnay, avec en plus un verger de prunes françaises d'Agen destinées aux pruneaux.",
+        "En 2026, la finca a réalisé un chiffre d'affaires brut de plus de US$50 000 et elle est en bonne voie pour faire de même en 2027. Une partie du malbec n'a que 6 ans : des totaux plus élevés sont donc prévus à l'avenir.",
         "La propriété comprend une maison pour l'ouvrier et un petit hangar de 400 sq ft (37 m²). La maison est une ancienne construction en adobe avec deux chambres, une cuisine, une salle à manger et une salle de bains.",
-        "Le matériel comprend un tracteur Massey Ferguson, une herse à 14 disques, un pulvérisateur de 600 litres et un autre de 200 litres.",
-        "Il y a 3 ha (7,5 acres) de chardonnay en plein rendement, 3,7 ha (9 acres) de malbec en plein rendement et environ 4 ha (11 acres) de malbec récemment planté, qui ne produit pas encore. S'y ajoutent 3 ha (7 acres) de pruniers qui donnent en moyenne 30 000 kilos par an. Le chardonnay donne en moyenne environ 20 000 kg par an et le malbec environ 30 000 kg par an."
+        "Le matériel comprend une herse à 14 disques, un pulvérisateur de 600 litres, un autre de 200 litres, etc. Un tracteur vigneron neuf de 50 ch à quatre roues motrices peut être négocié séparément.",
+        "Il y a 3 ha (7,4 acres) de chardonnay en plein rendement et 8 ha (20 acres) de malbec presque en plein rendement. Le chardonnay donne en moyenne environ 30 000 à 35 000 kg par an et le malbec environ 70 000 kg par an.",
+        "S'y ajoutent 3 ha (7,4 acres) de pruniers pour pruneaux, qui donnent en moyenne environ 10 000 à 20 000 kilos par an."
       ]
     },
     "beautiful-house-on-real-estate-property-in-mendoza-argentina": {
@@ -945,6 +954,27 @@
         "Cette finca de 25 acres (10 ha) à Las Paredes compte 8,5 acres de cabernet sauvignon sous filets, plus 3,4 acres de raisin de table sans filets. Située dans la zone viticole 1, réputée pour les grands vins, la propriété se trouve à moins de deux miles de l'endroit où la bodega Bianchi possède sa spectaculaire cave et ses vignobles, un ensemble de plusieurs millions de dollars.",
         "Le vignoble est proposé à un prix inférieur au seul coût de plantation d'un tel vignoble – et il faudrait ensuite cinq années de soins et de frais avant la première année de récolte correcte.",
         "Le prix de US$68 000 comprend l'essentiel des frais de clôture : c'est donc à peu près le total estimé que l'acquéreur devra payer."
+      ]
+    },
+    "mineral-springs-oasis-for-sale-mendoza-argentina": {
+      "title": "Refuge idyllique avec maison-dôme dans une oasis au microclimat",
+      "kicker": "Vue sur les Andes !",
+      "paragraphs": [
+        "Ce refuge de Punta del Agua se trouve à environ 50 miles (80 km) de la ville de General Alvear et à 110 miles (177 km) de San Rafael, dans la province de Mendoza. La superficie totale est de 3,72 ha (9,18 acres).",
+        "La résidence principale est une construction en dôme avec une mezzanine-chambre, deux chambres au rez-de-chaussée, une salle de bains et une cuisine-salle à manger. Un poêle à bois chauffe la maison en hiver, et elle reste fraîche en été avec de simples ventilateurs de plafond. Le dôme fait environ 650 sq ft (60 m²), mezzanine comprise.",
+        "La connexion internet est assurée par Starlink, avec des débits d'environ 100 Mbit/s.",
+        "Un puits sur la propriété fournit de l'eau minérale potable, et un puits communautaire dans la montagne offre une alimentation alternative par gravité, elle aussi en eau minérale.",
+        "L'Arroyo de los Patos (ruisseau des Canards), qui coule toute l'année, longe un côté de la propriété, laquelle compte de nombreux peupliers adultes répartis en bosquets. On y trouve plusieurs dizaines de poiriers, 6 abricotiers, de nombreux saules adultes et divers autres arbres d'ombrage.",
+        "Il y a 2 autres bâtiments (inachevés). Le ruisseau devant la propriété a un débit constant, et une source d'eau minérale se trouve sur place.",
+        "Les constructions sont solides, mais il leur manque toitures, fenêtres, portes et sols. L'une pourrait servir de petite maison d'hôtes (elle est rustique mais en grande partie terminée, avec une salle de bains séparée), et l'autre de remise ou d'atelier.",
+        "L'eau potable est proche de la surface et peut être pompée depuis un puits ; la source d'eau minérale pourrait aussi être utilisée.",
+        "La propriété dispose également d'une piscine et d'un barbecue à côté de la maison d'hôtes.",
+        "CE QUI REND PUNTA DEL AGUA SI PARTICULIER : le secteur est connu pour sa rivière aux eaux cristallines. L'eau est mise en bouteille et vendue dans le monde entier. Punta del Agua possède une piste en terre de 1 000 mètres pour petits avions de 4 et 6 places.",
+        "Punta del Agua est une localité et un district du département de San Rafael, dans la province de Mendoza, en Argentine. Le village se trouve dans une petite oasis, à l'intersection des routes provinciales 179 et 190.",
+        "Il bénéficie d'un microclimat très particulier, avec des températures agréables et seulement 15 jours sans soleil par an. Ce climat est dû au Cerro Nevado, une montagne de 3 810 mètres qui protège le lieu des aléas climatiques.",
+        "Le secteur compte plusieurs vallées semblables, d'une largeur maximale de 500 mètres et d'une longueur maximale de 10 km, au-delà desquelles les ruisseaux se perdent dans le désert sauvage. L'altitude se situe entre 800 et 950 mètres au-dessus du niveau de la mer.",
+        "Son principal attrait réside dans ses sources naturelles, dont l'eau est mise en bouteille et vendue sous la marque Punta del Agua.",
+        "La vallée principale regroupe la police, le poste de santé, la délégation municipale et les commerces ; au nord et au sud s'étendent d'autres vallées parallèles semblables, comme celle d'Agua Segura."
       ]
     }
   }

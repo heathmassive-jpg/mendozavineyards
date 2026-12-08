@@ -13,7 +13,8 @@
     "[FIXED IN ENGLISH SOURCE 2026-07-29] award-winning-winery-for-sale-in-mendoza-argentina[9]: English 'Qincho' read as 'quincho'.",
     "[FIXED IN ENGLISH SOURCE 2026-07-29] orchard-olives-property-for-sale-in-mendoza-argentina[9]: English typo 'AVERTISES' read as 'advertises'.",
     "[FIXED IN ENGLISH SOURCE 2026-07-29] castro[10]: English reads 'The kitchen is A fully fitted with woodburning fireplace ... It includes' and then breaks off. Translated as the complete clause; the trailing 'It includes' was dropped as it introduces nothing.",
-    "valle-de-uco-vineyard-wine-exports-hotel-project[14-18]: these are direct quotations from named wine critics (Parker, Suckling, Tastings). They ARE translated, because a tasting note is technical information a Spanish reader needs — but the paragraph introducing them now says '(traducidos del inglés)' so no one is led to believe the critic wrote in Spanish. Dennis Atencio's personal testimonial on the home page is handled the opposite way, and deliberately: there his own voice is the point."
+    "valle-de-uco-vineyard-wine-exports-hotel-project[14-18]: these are direct quotations from named wine critics (Parker, Suckling, Tastings). They ARE translated, because a tasting note is technical information a Spanish reader needs — but the paragraph introducing them now says '(traducidos del inglés)' so no one is led to believe the critic wrote in Spanish. Dennis Atencio's personal testimonial on the home page is handled the opposite way, and deliberately: there his own voice is the point.",
+    "[2026-12-07 UPDATE FROM LIVE SITE] historic-rural-estate (owners' statement), vineyard-property-with-orchard and mineral-springs-oasis-for-sale translated from Byron's live pages. English typos fixed on the way in ('more tha', 'Some the Malbec', '30,000 35,000 kg' read as a range, 'the building could serve' read as 'the other building', 'natural water slopes' read as 'natural springs')."
   ],
   "listings": {
     "valle-de-uco-boutique-winery-and-vineyard-for-sale-argentina": {
@@ -129,12 +130,14 @@
     "vineyard-property-for-sale-in-argentina-with-orchard": {
       "paragraphs": [
         "Esta finca en Cuadro Benegas, a pocos minutos de San Rafael, está totalmente implantada con viñedo de Malbec y Chardonnay, más un monte de ciruelo D'Agen francés para desecado.",
+        "En 2026 la finca facturó más de US$50.000 brutos y va en camino de repetirlo en 2027. Parte del Malbec tiene apenas 6 años, por lo que se proyectan totales mayores a futuro.",
         "La propiedad tiene una casa para el casero y un galpón chico de 400 pies cuadrados. La casa es una construcción antigua de adobe, con dos dormitorios, cocina, comedor y baño.",
-        "El equipamiento incluye un tractor Massey Ferguson, una rastra de discos de 14 platos, una pulverizadora de 600 litros y otra de 200 litros.",
-        "Hay 3 hectáreas (7,5 acres) de Chardonnay en plena producción, 3,7 hectáreas (9 acres) de Malbec en plena producción y unas 4 hectáreas (11 acres) de Malbec recién implantado que todavía no produce. Hay 3 hectáreas (7 acres) de ciruelo que rinden un promedio de 30.000 kilos por año. El Chardonnay promedia unos 20.000 kg anuales y el Malbec unos 30.000 kg anuales."
+        "El equipamiento incluye una rastra de discos de 14 platos, una pulverizadora de 600 litros, otra de 200 litros y demás. Hay un tractor viñatero nuevo de 50 hp, doble tracción, que se puede negociar por separado.",
+        "Hay 3 hectáreas (7,4 acres) de Chardonnay en plena producción y 8 hectáreas (20 acres) de Malbec casi en plena producción. El Chardonnay promedia entre 30.000 y 35.000 kg anuales y el Malbec unos 70.000 kg anuales.",
+        "Hay 3 hectáreas (7,4 acres) de ciruelo para desecado, que rinden un promedio de 10.000 a 20.000 kilos por año."
       ],
-      "title": "Finca de 15 ha (36 acres) con viñedo de vinos finos y monte de ciruelos",
-      "kicker": "Incluye maquinaria agrícola"
+      "title": "Finca rentable de 14 ha (35 acres) con viñedo de vinos finos y monte de ciruelos",
+      "kicker": "¡Precio rebajado!"
     },
     "mercedes": {
       "paragraphs": [
@@ -270,8 +273,7 @@
         "GALPÓN Y TRACTOR: el galpón de la propiedad está muy bien construido, tiene 600 pies cuadrados e incluye un tractor viñatero Fiat 400 antiguo, una pulverizadora de 1.000 litros y una rastra de 16 discos. El galpón también tiene alarma. El riego es por canal, y la propiedad tiene derechos de riego completos inscriptos en el título para toda la superficie.",
         "La finca tiene electricidad y está servida por agua de red."
       ],
-      "title": "Viñedo de vinos finos bien mantenido, con pileta y cabaña en excelente ubicación",
-      "kicker": "Incluye tractor e implementos"
+      "title": "Viñedo de vinos finos bien mantenido, con pileta y cabaña en excelente ubicación"
     },
     "top-winery-for-sale-in-mendoza-argentina": {
       "paragraphs": [
@@ -418,7 +420,7 @@
     "historic-rural-estate-home-property-for-sale-in-mendoza-argentina-reduced": {
       "paragraphs": [
         "Esta casona sobre 8 acres (3,2 hectáreas) fue originalmente la casa de campo del Coronel Campos, del 7.º de Caballería del Ejército Argentino, que la construyó hace más de 120 años. La calle siguiente lleva su nombre en su honor.",
-        "El precio acaba de reducirse en US$200.000 (25%) para una venta rápida.",
+        "El precio acaba de reducirse sustancialmente para una venta rápida.",
         "El cuerpo central de la casa tiene muros de adobe, y el hermoso parquet original realza el carácter del edificio principal, junto con las puertas altas originales, talladas a medida como se hacía hace un siglo.",
         "La casa tiene 324,5 metros cuadrados (3.492 pies cuadrados), más dos amplias galerías cubiertas a los costados que suman 136,75 metros cuadrados (1.470 pies cuadrados).",
         "La casa tiene en total 4 dormitorios. Dos son en suite y los otros dos se usan actualmente como gimnasio, escritorio y similares. Hay comedor, living, cocina, biblioteca y toilette con ducha.",
@@ -431,10 +433,19 @@
         "Amplia galería de estar con un gran hogar a leña, separada por un arco que genera otro ambiente de estar. Ambos sectores tienen calefactores a gas.",
         "2 dormitorios dobles en suite, ambos con calefactores a gas. El dormitorio principal tiene hogar a leña y vestidor.",
         "2 dormitorios adicionales. Uno tiene un ambiente contiguo que podría convertirse en otro baño en suite y vestidor. Tiene además calefactor a gas y una salamandra de hierro fundido.",
-        "Más sobre esta propiedad: información detallada de los dueños"
+        "DECLARACIÓN DE LOS DUEÑOS. Lo que se destaca comercialmente: entre las características que un comprador del rubro turismo, hotelería o eventos reconocerá de inmediato están las 3,2 hectáreas en la codiciada zona de Rama Caída, la residencia principal histórica (324,5 m² más 136,75 m² de galerías), un gran salón de eventos (166,91 m²) con cocina de escala comercial y baños separados para hombres y mujeres, y una suite de huéspedes con baño privado anexa al salón.",
+        "Hay además una casita independiente para hasta cuatro huéspedes, una pileta de 12 por 5 metros, dos quinchos que suman casi 95 m², varios sectores de parrilla y hornos tradicionales de pan y pizza, estacionamiento cubierto para seis vehículos, y un monte frutal establecido con jardines parquizados ya desarrollados.",
+        "El terreno adicional sin desarrollar es apto para glamping, cabañas, camping, actividades ecuestres u otros desarrollos turísticos (sujeto a habilitaciones). Muchos emprendimientos exitosos de eventos y hospedaje en la Argentina funcionan con bastante menos infraestructura que esta.",
+        "Escenario de ingresos 1 de los dueños, alojamiento boutique y alquiler del espacio: una operación de baja intensidad, con la casita como alojamiento con cocina propia o B&B y la habitación de huéspedes en suite disponible para reservas. Ingreso bruto anual estimado: aproximadamente US$35.000 a US$60.000.",
+        "Escenario de ingresos 2 de los dueños, negocio consolidado de hospedaje y eventos: un negocio activo que opera la casita y la suite de huéspedes durante todo el año, con opción de desayuno continental, de 15 a 20 casamientos, celebraciones o eventos corporativos por año, y varios retiros de bienestar o talleres cada año. Ingreso bruto anual estimado: aproximadamente US$90.000 a US$180.000.",
+        "Escenario de ingresos 3 de los dueños, destino de hospedaje y bienestar plenamente desarrollado: una operación con gestión profesional que incorpora alojamiento boutique, casamientos y celebraciones, eventos con catering completo, retiros corporativos, retiros de yoga y bienestar, experiencias de enoturismo y, a futuro, glamping, cabañas o alojamiento adicional (sujeto a habilitaciones). Ingreso bruto anual estimado: aproximadamente US$180.000 a US$480.000.",
+        "Estas cifras representan solo ingresos brutos y variarán según la ocupación, los precios, la promoción, los costos operativos y la escala.",
+        "Los dueños agregan que la propiedad ofrece múltiples fuentes de ingresos independientes a través del alojamiento turístico, los eventos privados, los retiros, las experiencias de hospitalidad y una futura expansión turística. La infraestructura existente incluye un espacio para eventos con capacidad para unos 100 a 150 invitados, una cocina de catering de tipo comercial, amplios sectores de entretenimiento al aire libre, jardines desarrollados y un monte frutal productivo.",
+        "La propiedad está a minutos de Valle Grande, de reconocidas bodegas, de restaurantes y de los servicios de Rama Caída, y es apta para hotelería boutique, casamientos de destino, retiros de bienestar y emprendimientos turísticos.",
+        "IMPORTANTE: Las declaraciones anteriores son opiniones de los dueños basadas en su propia investigación, y quedan sujetas a la verificación que realice el comprador."
       ],
       "title": "Hermosa casona histórica con pileta, casa principal y casas de huéspedes",
-      "kicker": "¡Recién rebajada US$250.000!"
+      "kicker": "¡Rebajada más de US$300.000!"
     },
     "home-with-guesthouse-on-farm-land-in-mendoza-argentina": {
       "paragraphs": [
@@ -519,8 +530,7 @@
         "Los dueños anteriores tenían una cadena de supermercados y operaban un feedlot en el campo para producción de carne. Mantenían 500 novillos de manera permanente en los corrales y otros 100 en los potreros con alambrado eléctrico. En esa época compraban los 500 animales para el feedlot con unos 100 kilos y los engordaban hasta 300 o 400 kilos en un período de 6 a 8 meses, antes de faenarlos para vender en sus locales. Apenas se faenaban, ingresaban nuevos animales, de modo que el feedlot estaba permanentemente lleno.",
         "En esa época trabajaban unos 75 acres de alfalfa en la propiedad, produciendo entre 1.500 y 2.000 rollos de fardo por año, y 25 acres de avena. Complementaban la dieta con maíz comprado."
       ],
-      "title": "Campo de 101 ha (250 acres) para ganadería o agricultura, con monte de membrillos y casa principal",
-      "kicker": "¡Vista a los Andes!"
+      "title": "Campo de 101 ha (250 acres) para ganadería o agricultura, con monte de membrillos y casa principal"
     },
     "olive-factory": {
       "paragraphs": [
@@ -647,8 +657,7 @@
         "Haga clic abajo para acceder al PROYECTO VITIVINÍCOLA VISTA FLORES ESTATE y ver más información",
         "Haga clic acá para acceder al Vista Flores Wine Project"
       ],
-      "title": "¡Valle de Uco! Increíble finca vitivinícola con vinos premiados, exportación y proyecto de resort de lujo",
-      "kicker": "Tres viñedos en total"
+      "title": "¡Valle de Uco! Increíble finca vitivinícola con vinos premiados, exportación y proyecto de resort de lujo"
     },
     "valle-de-uco-mendoza-fine-wine-vineyard-for-sale-with-winery-operation": {
       "paragraphs": [
@@ -957,6 +966,27 @@
       ],
       "title": "Viñedo de primer nivel — más de 40 ha (100+ acres) con 30 ha (75 acres) de uva premium",
       "kicker": "¡Los dueños invirtieron US$1,5 millones!"
+    },
+    "mineral-springs-oasis-for-sale-mendoza-argentina": {
+      "title": "Refugio idílico con casa domo en un oasis con microclima",
+      "kicker": "¡Vista a los Andes!",
+      "paragraphs": [
+        "Este refugio en Punta del Agua está a unas 50 millas (80 km) de la ciudad de General Alvear y a 110 millas (177 km) de San Rafael, en la provincia de Mendoza. La superficie total es de 3,72 hectáreas (9,18 acres).",
+        "La residencia principal es una construcción tipo domo con un entrepiso dormitorio, dos dormitorios en planta baja, baño y cocina-comedor. Hay una estufa a leña para el invierno, y en verano la casa se mantiene fresca solo con ventiladores de techo. El domo tiene aproximadamente 650 pies cuadrados (60 m²), incluido el entrepiso.",
+        "El servicio de internet es por Starlink, con velocidades de alrededor de 100 Mbps.",
+        "Un pozo en la propiedad provee agua mineral potable, y hay un pozo comunitario en la montaña que brinda un suministro alternativo por gravedad, también de agua mineral.",
+        "El Arroyo de los Patos, que corre todo el año, bordea uno de los lados de la propiedad, que tiene muchos álamos adultos agrupados por todo el terreno. Hay varias docenas de perales, 6 damascos, muchos sauces adultos y otros árboles de sombra.",
+        "Hay otras 2 construcciones (sin terminar). El arroyo frente a la propiedad tiene caudal constante, y hay una vertiente de agua mineral en el lugar.",
+        "Las construcciones son sólidas, pero les faltan techos, ventanas, puertas y pisos. Una podría usarse como pequeña casa de huéspedes (es rústica, pero está terminada en su mayor parte y tiene baño aparte), y la otra podría servir de depósito o taller.",
+        "El agua potable está cerca de la superficie y se puede bombear desde un pozo, o se podría usar la vertiente de agua mineral.",
+        "Cuenta además con una pileta y una parrilla junto a la casa de huéspedes.",
+        "POR QUÉ PUNTA DEL AGUA ES TAN ESPECIAL: la zona es conocida por su río de aguas cristalinas. El agua se embotella y se vende en todo el mundo. Punta del Agua tiene una pista de tierra de 1.000 metros para avionetas de 4 y 6 plazas.",
+        "Punta del Agua es una localidad y distrito del departamento de San Rafael, en la provincia de Mendoza, Argentina. El pueblo está en un pequeño oasis, en la intersección de las rutas provinciales 179 y 190.",
+        "Tiene un microclima muy particular, con temperaturas agradables y apenas 15 días sin sol al año. El responsable de este clima es el Cerro Nevado, una montaña de 3.810 metros de altura que protege el lugar de los vaivenes climáticos.",
+        "En la zona hay varios valles similares, de no más de 500 metros de ancho y no más de 10 km de extensión, tras los cuales los arroyos se pierden en el desierto agreste. La altitud va de los 800 a los 950 metros sobre el nivel del mar.",
+        "Su principal atractivo son las vertientes naturales, y el agua de vertiente de la zona se embotella y se vende con la marca Punta del Agua.",
+        "En el valle principal están la policía, la posta sanitaria, la delegación municipal y los comercios; hacia el norte y el sur hay otros valles paralelos similares, como el de Agua Segura."
+      ]
     }
   }
 }

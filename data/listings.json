@@ -1,18 +1,18 @@
 {
- "source": "https://www.byronlutz.com/ (crawled 2026-07-28)",
+ "source": "https://www.byronlutz.com/ (crawled 2026-07-28; updated from the live site 2026-12-07)",
  "note": "Figures parsed from listing headlines and body copy. VERIFY WITH BYRON before launch.",
- "count": 65,
+ "count": 66,
  "listings": [
   {
    "title": "Valle de Uco! Incredible Wine Estate with Award-Winning Wine Exports and Plans for a Luxury Resort Project",
-   "kicker": "Three Vineyards Total",
+   "kicker": "",
    "location": "Valle De Uco, Mendoza",
    "url": "https://www.byronlutz.com/valle-de-uco-vineyard-wine-exports-hotel-project-for-sale-mendoza-argentina",
    "thumb": "https://www.byronlutz.com/vistaflores-fotos/thumb.jpg",
    "priceText": "US$2.5 Million",
    "priceUsd": 2500000,
    "acres": null,
-   "status": "active",
+   "status": "sold",
    "flags": [],
    "excerpt": "This vineyard for sale is a turn-key opportunity with farm management in place and wine distribution in 11 countries. The vines range in age from 15 to 75 years old with Malbec, Cabernet Sauvignon, Cabernet Franc, Petit Verdot ...",
    "pricePerAcre": null,
@@ -797,8 +797,8 @@
    "location": "Gualtallary, Tupungato, Mendoza",
    "url": "https://www.byronlutz.com/valle-de-uco-mendoza-fine-wine-vineyard-for-sale-with-winery-operation",
    "thumb": "https://www.byronlutz.com/gualtallary-fotos/thumb1.jpg",
-   "priceText": "US$1.65 Million",
-   "priceUsd": 1650000,
+   "priceText": "US$1.4 Million",
+   "priceUsd": 1400000,
    "acres": null,
    "status": "active",
    "flags": [
@@ -809,7 +809,7 @@
    "slug": "valle-de-uco-mendoza-fine-wine-vineyard-for-sale-with-winery-operation",
    "pageTitle": "Premium Valle de Uco Vineyard in Mendoza, Argentina",
    "metaDescription": "Argentina Vineyards, Real Estate, Property, and Land for Sale",
-   "headline": "Premium Fine Wine Vineyard with Wine-Making Set Up in Valle de Uco, Mendoza REDUCED!: US$1.65 Million 113 Acres with 74 Acres in 12 Varieties of Fine Wine Grapes",
+   "headline": "Premium Fine Wine Vineyard with Wine-Making Set Up in Valle de Uco, Mendoza REDUCED!: US$1.4 Million 113 Acres with 74 Acres in 12 Varieties of Fine Wine Grapes",
    "paragraphs": [
     "This wonderfully well-kept vineyard estate, located in the stunning Uco Valley on Route 89, in Gualtallary, sits in the heart of Mendoza, world-renowned for exceptional wines.",
     "The property boasts a thriving vineyard cultivated under ideal conditions with prestigious grape varieties producing high- quality wines. Beyond its viticultural potential, the estate offers breathtaking views of the majestic Andes Mountains in an idyllic setting.",
@@ -1496,8 +1496,8 @@
    "location": "San Rafael, Mendoza, Argentina",
    "url": "https://www.byronlutz.com/forested-tourism-finca-with-home-cabins-vineyard-pool-for-sale-argentina",
    "thumb": "https://www.byronlutz.com/bonetto/thumb.jpeg",
-   "priceText": "US$700,000",
-   "priceUsd": 700000,
+   "priceText": "US$550,000",
+   "priceUsd": 550000,
    "acres": null,
    "status": "active",
    "flags": [
@@ -1508,7 +1508,7 @@
    "slug": "forested-tourism-finca-with-home-cabins-vineyard-pool-for-sale-argentina",
    "pageTitle": "Beautiful B&B Property with Vineyard & View for Sale",
    "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
-   "headline": "Beautiful Forested Tourism Finca with Cabanas, Pool & Vineyard: Reduced to US$700,000 Majestic 100-Year-old Trees, 3 Tourist Cabin Rentals and Lovely Owner's Home",
+   "headline": "Beautiful Forested Tourism Finca with Cabanas, Pool & Vineyard: Reduced to US$550,000 Majestic 100-Year-old Trees, 3 Tourist Cabin Rentals and Lovely Owner's Home",
    "paragraphs": [
     "This picturesque tourist property just over 6 acres (2.5 hectares) is located on a quiet paved road about 15 minutes from San Rafael in Cuadro Benegas, a tourist area.",
     "Property taxes are low and currently run less than $11 a month (USD $126/year).",
@@ -2521,19 +2521,19 @@
    "location": "San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/boutique-tourism-winery-vineyard-property-for-sale-in-argentina",
    "thumb": "https://www.byronlutz.com/morangi/thumb.jpeg",
-   "priceText": "US$595K",
-   "priceUsd": 595000,
+   "priceText": "US$550K",
+   "priceUsd": 550000,
    "acres": 11.0,
    "status": "active",
    "flags": [
     "reduced"
    ],
    "excerpt": "This small boutique winery does a great growing business in tourism wine tastings and sells everything to visitors without having to distribute or export. It includes a small Malbec vineyard and orchard in a tourist zone on 11 acres about 7 miles from town ...",
-   "pricePerAcre": 54091,
+   "pricePerAcre": 50000,
    "slug": "boutique-tourism-winery-vineyard-property-for-sale-in-argentina",
    "pageTitle": "Boutique Winery with Home & Vineyard for Sale",
    "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
-   "headline": "Boutique Winery with Strong Sales, Home & Vineyard - Reduced: US$595,000 30,000 Bottle Capacity, Tourism Sales from Wine Tastings and Other Products",
+   "headline": "Boutique Winery with Strong Sales, Home & Vineyard - Reduced: US$550,000 30,000 Bottle Capacity, Tourism Sales from Wine Tastings and Other Products",
    "paragraphs": [
     "This winery located in the tourist zone of Cuadro Benegas, is located about 7 miles from San Rafael, Mendoza.",
     "It sits on 11 acres (4.5 hectares) and has 5 acres (2 hectares) of fine wine Malbec grapes and 3.7 acres of plums. All is under protective netting.",
@@ -2784,27 +2784,27 @@
   },
   {
    "title": "Beautiful Historic Estate with Pool, Home & Guesthouses",
-   "kicker": "Just Reduced $250K!",
+   "kicker": "Reduced Over $300K!",
    "location": "San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/historic-rural-estate-home-property-for-sale-in-mendoza-argentina-reduced",
    "thumb": "https://www.byronlutz.com/historic-fotos/thumb.jpg",
-   "priceText": "US$550K",
-   "priceUsd": 550000,
+   "priceText": "US$395K",
+   "priceUsd": 395000,
    "acres": 8.0,
    "status": "active",
    "flags": [
     "reduced"
    ],
    "excerpt": "This 8-acre, 120-year-old estate with lush gardens & plum orchard was built by a military coronel and has great tourist income potential. The central part of the house has adobe walls and the beautiful original parquet flooring enhances the character of the main building ...",
-   "pricePerAcre": 68750,
+   "pricePerAcre": 49375,
    "needsReview": true,
    "slug": "historic-rural-estate-home-property-for-sale-in-mendoza-argentina-reduced",
    "pageTitle": "Historic Estate Home for Sale in San Rafael, Mendoza, Argentina",
    "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
-   "headline": "HISTORIC ESTATE HOME! Fruit Production & Tourism, Pool, Guesthouse & Pavillion: Just Reduced to US$600,000 120-Year-Old Home of Former Calvary Coronel, 8-Acre Estate with Lush Garden & Plum Orchard!",
+   "headline": "HISTORIC ESTATE HOME! Fruit Production & Tourism, Pool, Guesthouse & Pavillion: Just Reduced to US$395,000 120-Year-Old Home of Former Calvary Coronel, 8-Acre Estate with Lush Garden & Plum Orchard!",
    "paragraphs": [
     "This 8-acre (3.2 hectares) estate home was originally the Country Home of Coronel Campos of the Argentine 7th Cavalry, who built it more than 120 years ago. The next street down is named in his honor.",
-    "The price has just been reduced by US$200K (25%) for a quick sale.",
+    "The price has just been reduced substantially for a quick sale.",
     "The central part of the house has adobe walls and the beautiful original parquet flooring enhances the character of the main building along with tall original doors custom-hewn to measure as was done a century ago.",
     "The home is 324.5 square meters (3,492 square feet) plus two large covered galleries alongside the house that measure a total of 136.75 square meters (1470 square feet).",
     "The house has a total of 4 bedrooms. Two of them are ensuite, and the other two are currently utilized as a gym, study, etc. There is a dining room, living room, kitchen, library and cloakroom with shower.",
@@ -2817,7 +2817,16 @@
     "Long gallery living space with large open fire place and separated by an archway to create another living space. Both areas have gas heaters.",
     "2 double en suite bedrooms both with gas heaters. The main bedroom has an open fire place and a dressing room.",
     "2 additional bedrooms. One has a room off of it which could be another en suite and dressing room. Also has a gas heater and a cast iron wood burner.",
-    "More About This Property Detailed Information from the Owners"
+    "STATEMENT FROM THE OWNERS. What stands out commercially: the features that a tourism, hospitality or events buyer will immediately recognize include 3.2 hectares in sought-after Rama Caída, the historic main residence (324.5 m2 plus 136.75 m2 of galleries), a large event salon (166.91 m2) with commercial-scale kitchen facilities and separate men's and women's amenities, and a guest suite with ensuite attached to the salon.",
+    "There is also an independent casita accommodating up to four guests, a 12 meter by 5 meter swimming pool, two quinchos totalling almost 95 m2, multiple barbecue areas and traditional bread/pizza ovens, covered parking for six vehicles, and an established orchard with mature landscaped gardens.",
+    "Additional undeveloped land is suitable for glamping, cabins, camping, equestrian activities or further tourism development (subject to approvals). Many successful event and hospitality venues throughout Argentina operate with considerably less infrastructure than this.",
+    "The owners' revenue scenario 1, boutique accommodation and venue hire: a low-intensity operation with the casita operating as self-catering or B&B accommodation and the ensuite guest room available for bookings. Estimated annual gross revenue: approximately US$35,000 to US$60,000.",
+    "The owners' revenue scenario 2, established hospitality and events business: an active lifestyle business operating the casita and guest suite throughout the year, with a continental breakfast option, 15 to 20 weddings, celebrations or corporate events annually, and several wellness retreats or workshops each year. Estimated annual gross revenue: approximately US$90,000 to US$180,000.",
+    "The owners' revenue scenario 3, fully developed hospitality and wellness destination: a professionally managed operation incorporating boutique accommodation, weddings and celebrations, fully catered events, corporate retreats, yoga and wellness retreats, wine tourism experiences, and future glamping, cabins or additional accommodation (subject to approvals). Estimated annual gross revenue: approximately US$180,000 to US$480,000.",
+    "These figures represent gross revenue only and will vary depending on occupancy, pricing, marketing, operating costs and the scale.",
+    "The owners add that the estate offers multiple independent income streams through tourist accommodation, private events, retreats, hospitality experiences and future tourism expansion. Existing infrastructure includes an event venue accommodating approximately 100 to 150 guests, a commercial-style catering kitchen, extensive outdoor entertainment areas, mature gardens and a productive orchard.",
+    "The estate is just minutes from Valle Grande, renowned wineries, restaurants and the services of Rama Caída, and is suited to boutique hospitality, destination weddings, wellness retreats and tourism-based enterprises.",
+    "IMPORTANT: The above statements are the researched opinions of the owners and are subject to your own due diligence."
    ],
    "images": [
     {
@@ -3090,7 +3099,7 @@
    "income": true,
    "hasHome": true,
    "bitcoin": false,
-   "priceBand": "500000-1000000",
+   "priceBand": "200000-500000",
    "sizeBand": "0-50",
    "videos": [
     {
@@ -3799,7 +3808,7 @@
    "priceText": "US$550,000",
    "priceUsd": 550000,
    "acres": null,
-   "status": "active",
+   "status": "hidden",
    "flags": [],
    "excerpt": "This lovely old palacial home in downtown San Rafael is located on the Plaza San Martin. Each night the central plaza is a hub of activity where tourists and locals flock to the walking mall to dine at cafes, restaurants and coffee shops. The home has 5,380 square feet of living space under roof, a total of 18 rooms including 7 bedrooms, 6-1/2 baths, 3 kitchens, 5 living ...",
    "pricePerAcre": null,
@@ -4434,7 +4443,7 @@
    "priceText": "US$425K",
    "priceUsd": 425000,
    "acres": 66.0,
-   "status": "active",
+   "status": "hidden",
    "flags": [
     "reduced"
    ],
@@ -4475,7 +4484,7 @@
    "priceText": "US$400,000 ",
    "priceUsd": 400000,
    "acres": 100.0,
-   "status": "active",
+   "status": "hidden",
    "flags": [],
    "excerpt": "This beautiful 40-hectare farm (100 acres) with two homes has 30 hectares (75 acres) in fine wine grapes just outside General Alvear. The grapes are 75% syrah and 25% malbec. The vineyards are watered by drip irrigation and covered in anti-hail netting ...",
    "pricePerAcre": 4000,
@@ -4787,7 +4796,7 @@
    "priceText": "US$310,000",
    "priceUsd": 310000,
    "acres": null,
-   "status": "active",
+   "status": "hidden",
    "flags": [],
    "excerpt": "This property has lovely views of the river, the Arroyo San Carlos and the Andes Mountain range. There is a nice bluff over-looking the river that would be a wonderful place to build a house or two, tourist cabins, etc. ...",
    "pricePerAcre": null,
@@ -5222,7 +5231,7 @@
    "priceText": "US$280,000",
    "priceUsd": 280000,
    "acres": 540.0,
-   "status": "active",
+   "status": "hidden",
    "flags": [
     "reduced"
    ],
@@ -6012,19 +6021,19 @@
    "location": "Las Paredes, San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/conde",
    "thumb": "https://www.byronlutz.com/conde-fotos/thumb.jpg",
-   "priceText": "US$250,000",
-   "priceUsd": 250000,
+   "priceText": "US$220,000",
+   "priceUsd": 220000,
    "acres": 50.0,
    "status": "active",
    "flags": [
     "reduced"
    ],
    "excerpt": "This property includes US$50K in furnishings, vehicles, tools and equipment. 25 acres are in grapes with another 25 acres which can ...",
-   "pricePerAcre": 5000,
+   "pricePerAcre": 4400,
    "slug": "conde",
    "pageTitle": "Home & Vineyard for Sale in San Rafael, Mendoza",
    "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
-   "headline": "50-ACRE FARM WITH HALF IN GRAPES! Includes House, Tractor, Pickup Truck & More Land to Plant: REDUCED to US$250,000 Furnished House Located in a Good Vineyard Region About 20 Minutes from San Rafael, Mendoza",
+   "headline": "50-ACRE FARM WITH HALF IN GRAPES! Includes House, Tractor, Pickup Truck & More Land to Plant: REDUCED to US$220,000 Furnished House Located in a Good Vineyard Region About 20 Minutes from San Rafael, Mendoza",
    "paragraphs": [
     "INCLUDES US$50K IN FURNISHINGS, VEHICLES, TOOLS & EQUIPMENT!",
     "This 50-acre property includes a furnished home, a Ford Ranger pickup truck, a tractor with implements and lots of extras!",
@@ -6503,7 +6512,7 @@
    "priceText": "US$220K",
    "priceUsd": 220000,
    "acres": 37.0,
-   "status": "active",
+   "status": "hidden",
    "flags": [
     "reduced"
    ],
@@ -7389,29 +7398,31 @@
    "videos": []
   },
   {
-   "title": "36 Acre Farm with Fine Wine Vineyard and Plum Orchard",
-   "kicker": "Includes Farm Equipment",
+   "title": "Money-Making 35-Acre Farm with Fine Wine Vineyard and Plum Orchard",
+   "kicker": "Price Reduced!",
    "location": "Cuadro Benegas, San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/vineyard-property-for-sale-in-argentina-with-orchard",
    "thumb": "https://www.byronlutz.com/cuadro-benegas-11/thumb.jpg",
    "priceText": "US$180K",
    "priceUsd": 180000,
-   "acres": 36.0,
+   "acres": 35.0,
    "status": "active",
    "flags": [
     "reduced"
    ],
-   "excerpt": "This farm in Cuadro Benegas just outside of San Rafael is fully planted with Malbec and Chardonnay vineyard plus an orchard of French D'Agen plums for prunes. The property has a house for the worker and a small barn. The house is an old adobe structure with two bedrooms and kitchen ...",
-   "pricePerAcre": 5000,
+   "excerpt": "This vineyard outside of San Rafael is fully planted with Malbec and Chardonnay grapes plus French D'Agen plums for prunes. Gross income was over $50K in 2026 and should be the same in 2027. The property has a worker house and small barn with some equipment included ...",
+   "pricePerAcre": 5143,
    "slug": "vineyard-property-for-sale-in-argentina-with-orchard",
    "pageTitle": "Vineyard Property With Plums for Sale in Mendoza, Argentina",
    "metaDescription": "Argentina Vineyards, Real Estate, Property, Farms and Land for Sale",
-   "headline": "Vineyard with Fine Wine Grapes and Orchard on 36 Acres: Reduced to US$180,000 20 Acres of Malbec Grapes 7 Acres of Chardonnay 7 Acres of Drying Plums",
+   "headline": "Profitable Vineyard with Fine Wine Grapes and Orchard on 35 Acres: Reduced to US$180,000 20 Acres of Malbec Grapes 7.4 Acres of Chardonnay 7.4 Acres of Drying Plums",
    "paragraphs": [
     "This farm in Cuadro Benegas just outside of San Rafael is fully planted with Malbec and Chardonnay vineyard plus an orchard of French D'Agen plums for prunes.",
+    "In 2026 the farm grossed more than US$50K and is on target to do the same in 2027. Some of the Malbec vines are only 6 years old, so higher totals are forecast for the future.",
     "The property has a house for the worker and a small barn of 400 square feet. The house is an old adobe structure with two bedrooms and kitchen, dining room and bathroom.",
-    "Equipment includes a Massey Ferguson tractor, a 14-plate tractor disc, a 600 liter-sprayer, and another 200-liter sprayer.",
-    "There are 3 hectares (7.5 acres) of Chardonnay grapes in full production, 3.7 hectares (9 acres) of Malbec grapes in full production and about 4 hectares (11 acres) of newly planted Malbec which are not producing yet. There are 3 hectares (7 acres) of plums that produce an average of 30,000 kilos per year. The Chardonnay average about 20,000 kg per year and the Malbec average about 30,000 kg per year."
+    "Equipment includes a 14-plate tractor disc, a 600-liter sprayer, another 200-liter sprayer, etc. There is a new 50hp double-traction vineyard tractor that can be negotiated separately.",
+    "There are 3 hectares (7.4 acres) of Chardonnay grapes in full production and 8 hectares (20 acres) of Malbec grapes in almost full production. The Chardonnay average about 30,000 to 35,000 kg per year and the Malbec average about 70,000 kg per year.",
+    "There are 7.4 acres of drying plums, which produce an average of about 10,000 to 20,000 kilos per year."
    ],
    "images": [
     {
@@ -7443,38 +7454,13 @@
      "src": "https://www.byronlutz.com/cuadro-benegas-11/orchard2.jpeg",
      "declaredWidth": 450,
      "alt": ""
-    },
-    {
-     "src": "https://www.byronlutz.com/cuadro-benegas-11/new-grapes.jpeg",
-     "declaredWidth": 850,
-     "alt": ""
-    },
-    {
-     "src": "https://www.byronlutz.com/cuadro-benegas-11/new-grapes2.jpeg",
-     "declaredWidth": 850,
-     "alt": ""
-    },
-    {
-     "src": "https://www.byronlutz.com/cuadro-benegas-11/new-grapes-winter.jpeg",
-     "declaredWidth": 850,
-     "alt": ""
-    },
-    {
-     "src": "https://www.byronlutz.com/cuadro-benegas-11/vineyard1-vert.jpeg",
-     "declaredWidth": 450,
-     "alt": ""
-    },
-    {
-     "src": "https://www.byronlutz.com/cuadro-benegas-11/vineyard2-vert.jpeg",
-     "declaredWidth": 450,
-     "alt": ""
     }
    ],
    "types": [
-    "farm",
-    "vineyard"
+    "vineyard",
+    "farm"
    ],
-   "type": "farm",
+   "type": "vineyard",
    "region": "san-rafael",
    "water": "none",
    "income": true,
@@ -7486,17 +7472,15 @@
   },
   {
    "title": "250-Acre Ranch for Cattle or Agriculture with Quince Grove & Owner's Home",
-   "kicker": "View of the Andes!",
+   "kicker": "",
    "location": "Colonia Colomer, San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/ranch-for-cattle-agriculture-home-with-view-for-sale-mendoza-argentina",
    "thumb": "https://www.byronlutz.com/claudia/thumb.jpeg",
    "priceText": "US$170,000",
    "priceUsd": 170000,
    "acres": 250.0,
-   "status": "active",
-   "flags": [
-    "reduced"
-   ],
+   "status": "sold",
+   "flags": [],
    "excerpt": "This 250-acre ranch (100 hectares) is located east of San Rafael and is one square kilometer in area. The previous owners were a supermarket chain that ran a cattle feed-lot operation on the farm. ...",
    "pricePerAcre": 680,
    "slug": "ranch-for-cattle-agriculture-home-with-view-for-sale-mendoza-argentina",
@@ -7737,8 +7721,8 @@
    "location": "Rama Caida, San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/garden-property-tourism-home-with-pool-for-sale-mendoza-argentina",
    "thumb": "https://www.byronlutz.com/spence/thumb.jpeg",
-   "priceText": "US$160,000",
-   "priceUsd": 160000,
+   "priceText": "US$140,000",
+   "priceUsd": 140000,
    "acres": null,
    "status": "active",
    "flags": [
@@ -7749,7 +7733,7 @@
    "slug": "garden-property-tourism-home-with-pool-for-sale-mendoza-argentina",
    "pageTitle": "Gorgeous Garden Property with Pool Home for Sale in Mendoza, Argentina",
    "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
-   "headline": "Gorgeous Walled Garden Property with Pool Home on Nearly One Acre. Completely Furnished! Reduced to USD$160,000 Beautifully Landscaped and Located Minutes from Town in a Tourist Area",
+   "headline": "Gorgeous Walled Garden Property with Pool Home on Nearly One Acre. Completely Furnished! Reduced to USD$140,000 Beautifully Landscaped and Located Minutes from Town in a Tourist Area",
    "paragraphs": [
     "This picturesque walled garden property is just under one acre and extremely well-kept. It is located about 15 minutes from San Rafael in a very desirable tourist area known as Rama Caida.",
     "The remodeled home has 3 beds, 2 baths, a separate living area and an open kitchen/living/dining room. The house is 1,100 square feet with a 160-square-foot patio. They also have a tower for Internet. At the rear of the property is a garage/workshop with electric and plumbing (705 square feet) which could be converted into a nice comfortable guest house.",
@@ -8176,7 +8160,7 @@
   },
   {
    "title": "Well-Kept Fine Wine Vineyard with Pool and Cabana in Great Location",
-   "kicker": "Tractor & Implements Included",
+   "kicker": "",
    "location": "Las Paredes,San Rafael, Mendoza",
    "url": "https://www.byronlutz.com/well-kept-fine-wine-vineyard-for-sale-in-mendoza",
    "thumb": "https://www.byronlutz.com/howy/thumb.jpeg",
@@ -8184,7 +8168,9 @@
    "priceUsd": 150000,
    "acres": 13.8,
    "status": "active",
-   "flags": [],
+   "flags": [
+    "pending"
+   ],
    "excerpt": "This well-kept vineyard producing fine wine grapes has a great location at the entrance of San Rafael on the route across the desert from the city of Mendoza. There are 13.8 acres (5.6 hectares) of vineyard under netting with 5 hectares in Malbec and 8.8 acre in Merlot. ...",
    "pricePerAcre": 10870,
    "slug": "well-kept-fine-wine-vineyard-for-sale-in-mendoza",
@@ -8947,8 +8933,8 @@
    "location": "San Rafael, Mendoza, Argentina",
    "url": "https://www.byronlutz.com/orchard-olives-property-for-sale-in-mendoza-argentina",
    "thumb": "https://www.byronlutz.com/olives-plums/thumb1.jpg",
-   "priceText": "US$140,000",
-   "priceUsd": 140000,
+   "priceText": "US$135,000",
+   "priceUsd": 135000,
    "acres": 29.0,
    "status": "active",
    "flags": [
@@ -8956,11 +8942,11 @@
     "reduced"
    ],
    "excerpt": "This 12 hectare (24.5 acres) farm has a worker's house with barn and equipment included. It has about 4 hectares (10 acres) of D'Agen plums (for dried plums or prunes) and about 8 hectares (almost 20 acres) of mature olive trees. Olive varieties are arbequina and frantoio, which are for olive oil ...",
-   "pricePerAcre": 4828,
+   "pricePerAcre": 4655,
    "slug": "orchard-olives-property-for-sale-in-mendoza-argentina",
    "pageTitle": "",
    "metaDescription": "",
-   "headline": "JUST REDUCED! Well-Kept 29-Acre Farm with Plums and Olives: US$140K",
+   "headline": "JUST REDUCED! Well-Kept 29-Acre Farm with Plums and Olives: US$135K",
    "paragraphs": [
     "This 12-hectare(29.5 acres) farm has a worker house with barn and equipment included.",
     "It has 4 hectares (10 acres) of D'Agen plums (for dried plums/prunes) that harvested about 100,000 kilos (240,000 pounds) in 2024, but climate conditions led to a bad year in 2025 with just 25% of those totals. However, the current farm administrator says the trees look good so far this year, pointing to an excellent harvest if all holds.",
@@ -9468,6 +9454,281 @@
    "priceBand": null,
    "sizeBand": null,
    "videos": []
+  },
+  {
+   "title": "Idyllic Retreat with Domed House in Micro-Climate Oasis",
+   "kicker": "View of the Andes!",
+   "location": "Punta del Agua, Mendoza",
+   "url": "https://www.byronlutz.com/mineral-springs-oasis-for-sale-mendoza-argentina",
+   "thumb": "https://www.byronlutz.com/patrick/thumb.jpeg",
+   "priceText": "US$50,000",
+   "priceUsd": 50000,
+   "acres": 9.18,
+   "status": "active",
+   "flags": [
+    "new"
+   ],
+   "excerpt": "This unique 9-acre property has a natural mineral spring and a crystal-clear stream running alongside it near the quiet pueblo of Punta del Agua. There is a swimming pool, guesthouse and the main residence is two beds, one bath ...",
+   "pricePerAcre": 5447,
+   "slug": "mineral-springs-oasis-for-sale-mendoza-argentina",
+   "pageTitle": "Idyllic Retreat with Domed House for Sale",
+   "metaDescription": "Argentina Vineyards, Orchards, Farms and Land for Sale",
+   "headline": "Idyllic Retreat with Domed House, on 9 Acres in Unique Micro-Climate Oasis: US$50,000 Natural Mineral Spring Alongside a Crystal-Clear Stream 2 Miles from Punta del Agua, Mendoza",
+   "paragraphs": [
+    "This retreat in Punta del Agua is located about 50 miles from the city of General Alvear and 110 miles from San Rafael in the province of Mendoza. Total land area is 3.72 hectares (9.18 acres).",
+    "The principal residence is a domed structure with a bedroom loft, two downstairs bedrooms, bathroom and kitchen/dining room. There is a free-standing wood stove for winter, and the structure stays cool in summer with just ceiling fans. The domed structure is approximately 650 square feet including the loft area.",
+    "Internet is provided by Starlink, at speeds around 100Mbps.",
+    "A well on the property provides drinkable mineral water, and there's a community well in the mountains, which provides an alternate, gravity-fed water supply also sourced from mineral water.",
+    "The Arroyo de los Patos (Duck Stream), a year-round stream, abuts one length of the property, which has many mature poplar trees located in stands throughout the grounds. There are several dozen pear trees, 6 apricot trees, and many mature willows and various other shade trees.",
+    "There are another 2 buildings (unfinished). The stream in front of the property has a constant flow, and a mineral-water spring is onsite.",
+    "The structures are solid, but need roofs, windows, doors and floors. One could be used as a small guest house (it is rustic but mostly finished with a separate bath), and the other building could serve as a storage shed or a workshop.",
+    "Drinking water is near the surface, and can be pumped up from a well, or the mineral-water spring could be used.",
+    "Amenities include a swimming pool, and a barbecue grill next to the guest house.",
+    "WHAT MAKES PUNTA DEL AGUA SO SPECIAL: The area is known for its crystal-clear river. The water is bottled and sold worldwide. Punta del Agua has a 1,000-meter dirt runway for small 4 and 6-seater planes.",
+    "Punta del Agua is a town and district located in the San Rafael department of the province of Mendoza, Argentina. The town is located in a small oasis at the intersection of provincial routes 179 and 190.",
+    "It has a very particular microclimate, with pleasant temperatures and only 15 days without sun in the year. The thing responsible for this climate is Cerro Nevado, a mountain 3,810 meters high, which protects the place from climatic ups and downs.",
+    "In the area there are several similar valleys, with a width of no more than 500 meters and an extension of no more than 10 km, after which the streams are lost in the wild desert of the area. The altitude rises to between 800 and 950 meters above sea level.",
+    "Its main attraction is the natural springs, and spring water here is bottled and sold under the Punta del Agua brand.",
+    "In the main valley there are the police, the health post, the municipal office and the shops; to the north and south of it there are other similar parallel valleys, such as Agua Segura."
+   ],
+   "images": [
+    {
+     "src": "https://www.byronlutz.com/patrick/main.JPG",
+     "declaredWidth": 900,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/water-view.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/kitchen-clean.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/andes3.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view4.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/house6.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/house4.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/house1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/carport.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/loft-view1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/loft1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/loft2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/loft3.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/interior-wide.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/interior2.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/bed1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/bed2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/woodstove.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/bed4.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard5.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard6.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard7.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard8.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/yard9.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/quincho.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/quincho2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/quincho3.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/quincho5.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/quincho-interior.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/pool-full.jpg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/old-house.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view1.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view3.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view5.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view6.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view7.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view8.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/view9.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/pears.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/wild-eggs.jpeg",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/andes4.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    },
+    {
+     "src": "https://www.byronlutz.com/patrick/andes2.JPG",
+     "declaredWidth": 850,
+     "alt": ""
+    }
+   ],
+   "types": [
+    "home"
+   ],
+   "type": "home",
+   "region": "san-rafael",
+   "water": "well",
+   "income": false,
+   "hasHome": true,
+   "bitcoin": false,
+   "priceBand": "0-200000",
+   "sizeBand": "0-50"
   },
   {
    "title": "Luxury Boutique Hotel, Olive Oil Company, Olive Groves & Restaurant",

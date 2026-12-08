@@ -3177,24 +3177,6 @@
   "w": 900,
   "h": 675
  },
- "https://www.byronlutz.com/cuadro-benegas-11/new-grapes-winter.jpeg": {
-  "stem": "cuadro-benegas-11/new-grapes-winter",
-  "ext": ".jpeg",
-  "w": 850,
-  "h": 494
- },
- "https://www.byronlutz.com/cuadro-benegas-11/new-grapes.jpeg": {
-  "stem": "cuadro-benegas-11/new-grapes",
-  "ext": ".jpeg",
-  "w": 850,
-  "h": 515
- },
- "https://www.byronlutz.com/cuadro-benegas-11/new-grapes2.jpeg": {
-  "stem": "cuadro-benegas-11/new-grapes2",
-  "ext": ".jpeg",
-  "w": 850,
-  "h": 473
- },
  "https://www.byronlutz.com/cuadro-benegas-11/orchard1.jpeg": {
   "stem": "cuadro-benegas-11/orchard1",
   "ext": ".jpeg",
@@ -3213,23 +3195,11 @@
   "w": 300,
   "h": 225
  },
- "https://www.byronlutz.com/cuadro-benegas-11/vineyard1-vert.jpeg": {
-  "stem": "cuadro-benegas-11/vineyard1-vert",
-  "ext": ".jpeg",
-  "w": 450,
-  "h": 600
- },
  "https://www.byronlutz.com/cuadro-benegas-11/vineyard1.jpeg": {
   "stem": "cuadro-benegas-11/vineyard1",
   "ext": ".jpeg",
   "w": 845,
   "h": 520
- },
- "https://www.byronlutz.com/cuadro-benegas-11/vineyard2-vert.jpeg": {
-  "stem": "cuadro-benegas-11/vineyard2-vert",
-  "ext": ".jpeg",
-  "w": 450,
-  "h": 600
  },
  "https://www.byronlutz.com/cuadro-benegas-11/vineyard2.jpeg": {
   "stem": "cuadro-benegas-11/vineyard2",
@@ -8966,6 +8936,282 @@
   "ext": ".jpeg",
   "w": 996,
   "h": 415
+ },
+ "https://www.byronlutz.com/patrick/andes2.JPG": {
+  "stem": "patrick/andes2",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 476
+ },
+ "https://www.byronlutz.com/patrick/andes3.JPG": {
+  "stem": "patrick/andes3",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 495
+ },
+ "https://www.byronlutz.com/patrick/andes4.JPG": {
+  "stem": "patrick/andes4",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 480
+ },
+ "https://www.byronlutz.com/patrick/bed1.JPG": {
+  "stem": "patrick/bed1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 558
+ },
+ "https://www.byronlutz.com/patrick/bed2.JPG": {
+  "stem": "patrick/bed2",
+  "ext": ".jpg",
+  "w": 848,
+  "h": 576
+ },
+ "https://www.byronlutz.com/patrick/bed4.jpg": {
+  "stem": "patrick/bed4",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 554
+ },
+ "https://www.byronlutz.com/patrick/carport.JPG": {
+  "stem": "patrick/carport",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 505
+ },
+ "https://www.byronlutz.com/patrick/house1.JPG": {
+  "stem": "patrick/house1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 502
+ },
+ "https://www.byronlutz.com/patrick/house4.JPG": {
+  "stem": "patrick/house4",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 490
+ },
+ "https://www.byronlutz.com/patrick/house6.JPG": {
+  "stem": "patrick/house6",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 550
+ },
+ "https://www.byronlutz.com/patrick/interior-wide.jpeg": {
+  "stem": "patrick/interior-wide",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 556
+ },
+ "https://www.byronlutz.com/patrick/interior2.jpg": {
+  "stem": "patrick/interior2",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 545
+ },
+ "https://www.byronlutz.com/patrick/kitchen-clean.jpg": {
+  "stem": "patrick/kitchen-clean",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 638
+ },
+ "https://www.byronlutz.com/patrick/loft-view1.JPG": {
+  "stem": "patrick/loft-view1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 575
+ },
+ "https://www.byronlutz.com/patrick/loft1.JPG": {
+  "stem": "patrick/loft1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 518
+ },
+ "https://www.byronlutz.com/patrick/loft2.JPG": {
+  "stem": "patrick/loft2",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 542
+ },
+ "https://www.byronlutz.com/patrick/loft3.jpeg": {
+  "stem": "patrick/loft3",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 533
+ },
+ "https://www.byronlutz.com/patrick/main.JPG": {
+  "stem": "patrick/main",
+  "ext": ".jpg",
+  "w": 900,
+  "h": 506
+ },
+ "https://www.byronlutz.com/patrick/old-house.JPG": {
+  "stem": "patrick/old-house",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 518
+ },
+ "https://www.byronlutz.com/patrick/pears.JPG": {
+  "stem": "patrick/pears",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 521
+ },
+ "https://www.byronlutz.com/patrick/pool-full.jpg": {
+  "stem": "patrick/pool-full",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 397
+ },
+ "https://www.byronlutz.com/patrick/quincho-interior.jpg": {
+  "stem": "patrick/quincho-interior",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 495
+ },
+ "https://www.byronlutz.com/patrick/quincho.JPG": {
+  "stem": "patrick/quincho",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 537
+ },
+ "https://www.byronlutz.com/patrick/quincho2.JPG": {
+  "stem": "patrick/quincho2",
+  "ext": ".jpg",
+  "w": 846,
+  "h": 561
+ },
+ "https://www.byronlutz.com/patrick/quincho3.jpg": {
+  "stem": "patrick/quincho3",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 478
+ },
+ "https://www.byronlutz.com/patrick/quincho5.jpeg": {
+  "stem": "patrick/quincho5",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 469
+ },
+ "https://www.byronlutz.com/patrick/thumb.jpeg": {
+  "stem": "patrick/thumb",
+  "ext": ".jpeg",
+  "w": 350,
+  "h": 201
+ },
+ "https://www.byronlutz.com/patrick/view1.JPG": {
+  "stem": "patrick/view1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 511
+ },
+ "https://www.byronlutz.com/patrick/view2.JPG": {
+  "stem": "patrick/view2",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 485
+ },
+ "https://www.byronlutz.com/patrick/view3.JPG": {
+  "stem": "patrick/view3",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 536
+ },
+ "https://www.byronlutz.com/patrick/view4.JPG": {
+  "stem": "patrick/view4",
+  "ext": ".jpg",
+  "w": 838,
+  "h": 555
+ },
+ "https://www.byronlutz.com/patrick/view5.JPG": {
+  "stem": "patrick/view5",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 419
+ },
+ "https://www.byronlutz.com/patrick/view6.JPG": {
+  "stem": "patrick/view6",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 533
+ },
+ "https://www.byronlutz.com/patrick/view7.JPG": {
+  "stem": "patrick/view7",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 539
+ },
+ "https://www.byronlutz.com/patrick/view8.JPG": {
+  "stem": "patrick/view8",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 554
+ },
+ "https://www.byronlutz.com/patrick/view9.JPG": {
+  "stem": "patrick/view9",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 526
+ },
+ "https://www.byronlutz.com/patrick/water-view.jpeg": {
+  "stem": "patrick/water-view",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 430
+ },
+ "https://www.byronlutz.com/patrick/wild-eggs.jpeg": {
+  "stem": "patrick/wild-eggs",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 392
+ },
+ "https://www.byronlutz.com/patrick/woodstove.jpeg": {
+  "stem": "patrick/woodstove",
+  "ext": ".jpeg",
+  "w": 850,
+  "h": 556
+ },
+ "https://www.byronlutz.com/patrick/yard1.JPG": {
+  "stem": "patrick/yard1",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 498
+ },
+ "https://www.byronlutz.com/patrick/yard2.JPG": {
+  "stem": "patrick/yard2",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 509
+ },
+ "https://www.byronlutz.com/patrick/yard5.JPG": {
+  "stem": "patrick/yard5",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 518
+ },
+ "https://www.byronlutz.com/patrick/yard6.JPG": {
+  "stem": "patrick/yard6",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 517
+ },
+ "https://www.byronlutz.com/patrick/yard7.JPG": {
+  "stem": "patrick/yard7",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 503
+ },
+ "https://www.byronlutz.com/patrick/yard8.JPG": {
+  "stem": "patrick/yard8",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 528
+ },
+ "https://www.byronlutz.com/patrick/yard9.JPG": {
+  "stem": "patrick/yard9",
+  "ext": ".jpg",
+  "w": 850,
+  "h": 527
  },
  "https://www.byronlutz.com/pichana-fotos/adobe-oven.jpg": {
   "stem": "pichana-fotos/adobe-oven",
